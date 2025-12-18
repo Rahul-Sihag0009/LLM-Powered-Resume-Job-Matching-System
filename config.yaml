@@ -1,0 +1,12 @@
+app:
+  app_name: "llm-resume-matching"
+  env: "local"
+  database_url: "postgresql+psycopg2://resume_user:resume_pass@db:5432/resume_matching"
+  embedding_backend: "sentence_transformers"
+  embedding_model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  faiss_index_path: "data/faiss_index.bin"
+  mlflow_tracking_uri: "http://mlflow:5000"
+  mlflow_experiment_name: "resume_matching"
+  log_level: "INFO"
+
+
